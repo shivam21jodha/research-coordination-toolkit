@@ -1,0 +1,47 @@
+{
+ "as_of": "2026-12-15",
+ "summary": {
+  "Contributors who expressed interest": 30,
+  "Fully onboarded": 28,
+  "Stalled at agreement": 2,
+  "Sessions held": 14,
+  "Attendances": 105,
+  "Contributors at 2+ sessions": 21,
+  "Onboarded, no session in 90 days (follow up)": 5,
+  "Attended before agreement signed": 1,
+  "Claims": 100,
+  "Claims paid within 30 days": 70,
+  "Claims overdue (open > 30 days)": 2,
+  "Claims with no attendance record": 1,
+  "Median days to pay (paid claims)": 18.0,
+  "Actions logged": 36,
+  "Actions overdue": 1,
+  "Budget spent (S$, made-up)": 9090
+ },
+ "spent": {
+  "Printing and materials": 280,
+  "Travel": 2100,
+  "Venue and refreshments": 2420,
+  "Website": 240,
+  "Contributor reimbursements": 4050
+ },
+ "budget": {
+  "Contributor reimbursements": 6000,
+  "Venue and refreshments": 3000,
+  "Printing and materials": 600,
+  "Website": 500,
+  "Travel": 3000
+ },
+ "year_gone": 0.953,
+ "drifters": [
+  "C01",
+  "C02",
+  "C03"
+ ],
+ "planted": [
+  "C07 attended S11 with no signed agreement",
+  "C03 claimed for S04 without attending",
+  "two S11 claims left unpaid past 30 days",
+  "one September action left open"
+ ]
+}

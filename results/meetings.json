@@ -1,0 +1,477 @@
+{
+ "rotation": [
+  {
+   "month": "Jan",
+   "date": "2027-01-20",
+   "start_utc": "2027-01-20T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Feb",
+   "date": "2027-02-17",
+   "start_utc": "2027-02-17T23:00:00+00:00",
+   "local": {
+    "Singapore": "Thu 07:00",
+    "Oxford": "Wed 23:00",
+    "New York": "Wed 18:00",
+    "San Francisco": "Wed 15:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 4,
+    "New York": 1,
+    "San Francisco": 0
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Mar",
+   "date": "2027-03-17",
+   "start_utc": "2027-03-17T13:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 21:00",
+    "Oxford": "Wed 13:00",
+    "New York": "Wed 09:00",
+    "San Francisco": "Wed 06:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 4
+   },
+   "workable_slots": 8
+  },
+  {
+   "month": "Apr",
+   "date": "2027-04-21",
+   "start_utc": "2027-04-21T13:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 21:00",
+    "Oxford": "Wed 14:00",
+    "New York": "Wed 09:00",
+    "San Francisco": "Wed 06:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 4
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "May",
+   "date": "2027-05-19",
+   "start_utc": "2027-05-19T14:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 22:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Jun",
+   "date": "2027-06-16",
+   "start_utc": "2027-06-16T13:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 21:00",
+    "Oxford": "Wed 14:00",
+    "New York": "Wed 09:00",
+    "San Francisco": "Wed 06:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 4
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Jul",
+   "date": "2027-07-21",
+   "start_utc": "2027-07-21T14:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 22:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Aug",
+   "date": "2027-08-18",
+   "start_utc": "2027-08-18T13:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 21:00",
+    "Oxford": "Wed 14:00",
+    "New York": "Wed 09:00",
+    "San Francisco": "Wed 06:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 4
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Sep",
+   "date": "2027-09-15",
+   "start_utc": "2027-09-15T14:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 22:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Oct",
+   "date": "2027-10-20",
+   "start_utc": "2027-10-20T13:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 21:00",
+    "Oxford": "Wed 14:00",
+    "New York": "Wed 09:00",
+    "San Francisco": "Wed 06:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 4
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Nov",
+   "date": "2027-11-17",
+   "start_utc": "2027-11-17T23:00:00+00:00",
+   "local": {
+    "Singapore": "Thu 07:00",
+    "Oxford": "Wed 23:00",
+    "New York": "Wed 18:00",
+    "San Francisco": "Wed 15:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 4,
+    "New York": 1,
+    "San Francisco": 0
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Dec",
+   "date": "2027-12-15",
+   "start_utc": "2027-12-15T23:00:00+00:00",
+   "local": {
+    "Singapore": "Thu 07:00",
+    "Oxford": "Wed 23:00",
+    "New York": "Wed 18:00",
+    "San Francisco": "Wed 15:00"
+   },
+   "cost": {
+    "Singapore": 1,
+    "Oxford": 4,
+    "New York": 1,
+    "San Francisco": 0
+   },
+   "workable_slots": 6
+  }
+ ],
+ "fixed": [
+  {
+   "month": "Jan",
+   "date": "2027-01-20",
+   "start_utc": "2027-01-20T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Feb",
+   "date": "2027-02-17",
+   "start_utc": "2027-02-17T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Mar",
+   "date": "2027-03-17",
+   "start_utc": "2027-03-17T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 8
+  },
+  {
+   "month": "Apr",
+   "date": "2027-04-21",
+   "start_utc": "2027-04-21T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "May",
+   "date": "2027-05-19",
+   "start_utc": "2027-05-19T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Jun",
+   "date": "2027-06-16",
+   "start_utc": "2027-06-16T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Jul",
+   "date": "2027-07-21",
+   "start_utc": "2027-07-21T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Aug",
+   "date": "2027-08-18",
+   "start_utc": "2027-08-18T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Sep",
+   "date": "2027-09-15",
+   "start_utc": "2027-09-15T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Oct",
+   "date": "2027-10-20",
+   "start_utc": "2027-10-20T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 16:00",
+    "New York": "Wed 11:00",
+    "San Francisco": "Wed 08:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Nov",
+   "date": "2027-11-17",
+   "start_utc": "2027-11-17T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  },
+  {
+   "month": "Dec",
+   "date": "2027-12-15",
+   "start_utc": "2027-12-15T15:00:00+00:00",
+   "local": {
+    "Singapore": "Wed 23:00",
+    "Oxford": "Wed 15:00",
+    "New York": "Wed 10:00",
+    "San Francisco": "Wed 07:00"
+   },
+   "cost": {
+    "Singapore": 4,
+    "Oxford": 0,
+    "New York": 0,
+    "San Francisco": 1
+   },
+   "workable_slots": 6
+  }
+ ],
+ "rotation_points": {
+  "Singapore": 24,
+  "Oxford": 12,
+  "New York": 3,
+  "San Francisco": 24
+ },
+ "fixed_points": {
+  "Singapore": 48,
+  "Oxford": 0,
+  "New York": 0,
+  "San Francisco": 12
+ },
+ "rotation_late": {
+  "Singapore": 4,
+  "Oxford": 3,
+  "New York": 0,
+  "San Francisco": 5
+ },
+ "fixed_late": {
+  "Singapore": 12,
+  "Oxford": 0,
+  "New York": 0,
+  "San Francisco": 0
+ },
+ "dst_gap_4h_spans": [
+  [
+   "2027-03-14",
+   "2027-03-27"
+  ],
+  [
+   "2027-10-31",
+   "2027-11-06"
+  ]
+ ],
+ "dst_gap_4h_days": 21,
+ "workable_slots_per_day": [
+  6,
+  8
+ ]
+}
